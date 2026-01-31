@@ -4,6 +4,13 @@ A modern, secure real-time messaging application built with React, TypeScript, a
 
 > Built during the **Sourcery Academy 2025 Fall** internship program.
 
+## Related
+
+- [Aurora Chat Backend](https://github.com/xmivte/aurora-chat-backend) — Java Spring Boot backend API
+
+- [Aurora Chat Frontend](https://github.com/xmivte/aurora-chat-frontend) — React + TypeScript frontend
+
+  
 ## Features
 
 - **End-to-End Encryption** — AES-GCM 256-bit client-side encryption with sender key exchange protocol
@@ -128,11 +135,5 @@ WebSocket connections via SockJS/STOMP provide instant message delivery, typing 
 - Viktoras Timofejevas
 
 **Mentor:** Edvinas Jaskovikas
-
-## Related
-
-- [Aurora Chat Backend](https://github.com/xmivte/aurora-chat-backend) — Java Spring Boot backend API
-
-- [Aurora Chat Frontend](https://github.com/xmivte/aurora-chat-frontend) — React + TypeScript frontend
 
 *Built at Sourcery Academy 2025*
